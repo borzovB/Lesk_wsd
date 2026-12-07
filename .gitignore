@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+annot.opcorpora.xml.bz2
+dict.opcorpora.xml.bz2
+dictionary.txt
+lab1_model.pkl
